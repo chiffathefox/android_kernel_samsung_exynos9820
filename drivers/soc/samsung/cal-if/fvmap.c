@@ -462,6 +462,7 @@ static void fvmap_copy_from_sram(void __iomem *map_base, void __iomem *sram_base
 			}
 
 
+			pr_err("%s: vclk->list[%d] = %x for id=%u\n", __func__, j, member_addr, vclk->id);
 			vclk->list[j] = cmucal_get_id_by_addr(member_addr);
 
 			if (vclk->list[j] == INVALID_CLK_ID)
