@@ -215,16 +215,21 @@ unsigned long vclk_recalc_rate(unsigned int id)
 	struct vclk *vclk;
 	int i, ret;
 
+	pr_err("%s:%d id=%u\n", __func__, __LINE__, id);
+
 	if (!IS_VCLK(id))
 		return ra_recalc_rate(id);
 
+	pr_err("%s:%d id=%u\n", __func__, __LINE__, id);
 	vclk = cmucal_get_node(id);
 	if (!vclk)
 		return 0;
 
+	pr_err("%s:%d id=%u\n", __func__, __LINE__, id);
 	if (IS_DFS_VCLK(vclk->id) ||
 	    IS_COMMON_VCLK(vclk->id) ||
 	    IS_ACPM_VCLK(vclk->id)) {
+	pr_err("%s:%d id=%u\n", __func__, __LINE__, id);
 		for (i = 0; i < vclk->num_rates; i++) {
 			ret = ra_compare_clk_list(vclk->lut[i].params,
 						  vclk->list,
@@ -234,12 +239,14 @@ unsigned long vclk_recalc_rate(unsigned int id)
 				break;
 			}
 		}
+	pr_err("%s:%d id=%u\n", __func__, __LINE__, id);
 
 		if (i == vclk->num_rates) {
 			vclk->vrate = 0;
 			pr_debug("%s:%x failed\n", __func__, id);
 		}
 	} else {
+	pr_err("%s:%d id=%u\n", __func__, __LINE__, id);
 		vclk->vrate = ra_recalc_rate(vclk->list[0]);
 	}
 

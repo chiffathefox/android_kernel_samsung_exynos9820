@@ -107,6 +107,8 @@ unsigned long cal_dfs_get_rate(unsigned int id)
 {
 	int ret;
 
+	pr_err("%s: id=%u on=%d\n", __func__, id);
+
 	if (cal_check_hiu_dvfs_id && cal_check_hiu_dvfs_id(id))
 		return exynos_hiu_get_freq(id);
 
