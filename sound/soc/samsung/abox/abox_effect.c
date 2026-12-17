@@ -285,7 +285,7 @@ static int samsung_abox_effect_remove(struct platform_device *pdev)
 
 static const struct of_device_id samsung_abox_effect_match[] = {
 	{
-		.compatible = "samsung,abox-effect",
+		.compatible = "samsung,abox-effect1",
 	},
 	{},
 };

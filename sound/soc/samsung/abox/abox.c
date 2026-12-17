@@ -3048,7 +3048,7 @@ static void samsung_abox_shutdown(struct platform_device *pdev)
 
 static const struct of_device_id samsung_abox_match[] = {
 	{
-		.compatible = "samsung,abox",
+		.compatible = "samsung,abox1",
 	},
 	{},
 };

@@ -76,7 +76,7 @@ static int samsung_abox_vss_remove(struct platform_device *pdev)
 
 static const struct of_device_id samsung_abox_vss_match[] = {
 	{
-		.compatible = "samsung,abox-vss",
+		.compatible = "samsung,abox-vss1",
 	},
 	{},
 };

@@ -225,7 +225,7 @@ static int samsung_abox_adaptation_remove(struct platform_device *pdev)
 
 static const struct of_device_id samsung_abox_adaptation_match[] = {
 	{
-		.compatible = "samsung,abox-adaptation",
+		.compatible = "samsung,abox-adaptation1",
 	},
 	{},
 };

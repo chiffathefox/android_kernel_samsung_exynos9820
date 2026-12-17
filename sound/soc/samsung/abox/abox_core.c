@@ -493,7 +493,7 @@ static int abox_core_wait_for_firmware(void *context,
 
 static const struct of_device_id samsung_abox_core_match[] = {
 	{
-		.compatible = "samsung,abox-core",
+		.compatible = "samsung,abox-core1",
 	},
 	{},
 };

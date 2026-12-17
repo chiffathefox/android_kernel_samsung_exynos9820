@@ -691,7 +691,7 @@ const char *abox_uaif_get_str_name(int id, int stream)
 
 static const struct of_device_id samsung_abox_if_match[] = {
 	{
-		.compatible = "samsung,abox-uaif",
+		.compatible = "samsung,abox-uaif1",
 		.data = (void *)&(struct abox_if_of_data){
 			.get_dai_id = abox_uaif_get_dai_id,
 			.get_dai_name = abox_uaif_get_dai_name,
@@ -700,7 +700,7 @@ static const struct of_device_id samsung_abox_if_match[] = {
 		},
 	},
 	{
-		.compatible = "samsung,abox-dsif",
+		.compatible = "samsung,abox-dsif1",
 		.data = (void *)&(struct abox_if_of_data){
 			.get_dai_id = abox_dsif_get_dai_id,
 			.get_dai_name = abox_dsif_get_dai_name,

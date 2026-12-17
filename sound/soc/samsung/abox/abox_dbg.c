@@ -550,7 +550,7 @@ static int samsung_abox_debug_remove(struct platform_device *pdev)
 
 static const struct of_device_id samsung_abox_debug_match[] = {
 	{
-		.compatible = "samsung,abox-debug",
+		.compatible = "samsung,abox-debug1",
 	},
 	{},
 };

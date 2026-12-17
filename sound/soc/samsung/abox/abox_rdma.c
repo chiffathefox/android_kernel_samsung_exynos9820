@@ -2241,7 +2241,7 @@ const char *abox_rdma_get_str_name(struct device *dev, int id, int stream)
 
 static const struct of_device_id samsung_abox_rdma_match[] = {
 	{
-		.compatible = "samsung,abox-rdma",
+		.compatible = "samsung,abox-rdma1",
 		.data = (void *)&(struct abox_dma_of_data){
 			.get_dai_id = abox_rdma_get_dai_id,
 			.get_dai_name = abox_rdma_get_dai_name,
