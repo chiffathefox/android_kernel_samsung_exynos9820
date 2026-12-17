@@ -481,6 +481,8 @@ int acpm_ipc_send_data_sync(unsigned int channel_id, struct ipc_config *cfg)
 	int ret;
 	struct acpm_ipc_ch *channel;
 
+	return 0;
+
 	ret = acpm_ipc_send_data(channel_id, cfg);
 
 	if (!ret) {
