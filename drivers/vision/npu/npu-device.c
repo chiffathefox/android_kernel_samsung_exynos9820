@@ -657,7 +657,7 @@ static const struct dev_pm_ops npu_pm_ops = {
 #ifdef CONFIG_OF
 static const struct of_device_id exynos_npu_match[] = {
 	{
-		.compatible = "samsung,exynos-npu"
+		.compatible = "samsung,exynos-npu1"
 	},
 	{}
 };
@@ -702,8 +702,6 @@ static void __exit npu_device_exit(void)
 }
 
 
-late_initcall(npu_device_init);
-module_exit(npu_device_exit);
 
 
 MODULE_AUTHOR("Eungjoo Kim<ej7.kim@samsung.com>");
