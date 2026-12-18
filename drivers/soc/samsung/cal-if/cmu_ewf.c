@@ -119,7 +119,7 @@ static int cmuewf_remove(struct platform_device *pdev)
 }
 
 static const struct of_device_id cmuewf_match[] = {
-	{ .compatible = "samsung,exynos-cmuewf" },
+	{ .compatible = "samsung,exynos-cmuewf1" },
 	{},
 };
 
@@ -138,5 +138,3 @@ static int __init early_wakeup_forced_enable_init(void)
 
 	return platform_driver_register(&samsung_cmuewf_driver);
 }
-
-arch_initcall(early_wakeup_forced_enable_init);
