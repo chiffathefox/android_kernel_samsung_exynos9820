@@ -215,7 +215,7 @@ static int adv_tracer_misc_remove(struct platform_device *pdev)
 
 static const struct of_device_id adv_tracer_misc_match[] = {
 	{
-		.compatible = "samsung,exynos-adv-tracer-misc",
+		.compatible = "samsung,exynos-adv-tracer-misc1",
 	},
 	{},
 };
@@ -234,4 +234,3 @@ static int __init adv_tracer_misc_init(void)
 {
 	return platform_driver_register(&adv_tracer_misc_drv);
 }
-late_initcall_sync(adv_tracer_misc_init);
