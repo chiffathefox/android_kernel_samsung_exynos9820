@@ -221,7 +221,7 @@ static int adv_tracer_s2d_remove(struct platform_device *pdev)
 
 static const struct of_device_id adv_tracer_s2d_match[] = {
 	{
-		.compatible = "samsung,exynos-adv-tracer-s2d1",
+		.compatible = "samsung,exynos-adv-tracer-s2d",
 	},
 	{},
 };
@@ -240,3 +240,4 @@ static int __init adv_tracer_s2d_init(void)
 {
 	return platform_driver_register(&adv_tracer_s2d_drv);
 }
+subsys_initcall(adv_tracer_s2d_init);
