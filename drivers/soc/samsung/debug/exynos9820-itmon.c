@@ -686,7 +686,7 @@ static struct itmon_dev *g_itmon;
 ATOMIC_NOTIFIER_HEAD(itmon_notifier_list);
 
 static const struct of_device_id itmon_dt_match[] = {
-	{.compatible = "samsung,exynos-itmon",
+	{.compatible = "samsung,exynos-itmon1",
 	 .data = NULL,},
 	{},
 };
@@ -2174,7 +2174,6 @@ static struct platform_driver exynos_itmon_driver = {
 		   },
 };
 
-module_platform_driver(exynos_itmon_driver);
 
 MODULE_DESCRIPTION("Samsung Exynos ITMON DRIVER");
 MODULE_AUTHOR("Hosung Kim <hosung0.kim@samsung.com");
