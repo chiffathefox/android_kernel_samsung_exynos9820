@@ -2082,7 +2082,7 @@ static int beyond_audio_remove(struct platform_device *pdev)
 
 #if IS_ENABLED(CONFIG_OF)
 static const struct of_device_id beyond_audio_of_match[] = {
-	{ .compatible = "samsung,beyond-madera", },
+	{ .compatible = "samsung,beyond-madera1", },
 	{},
 };
 MODULE_DEVICE_TABLE(of, beyond_audio_of_match);
