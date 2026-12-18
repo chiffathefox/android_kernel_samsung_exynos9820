@@ -432,7 +432,7 @@ static int exynos_hdcp_probe(struct platform_device *pdev)
 }
 
 static const struct of_device_id exynos_hdcp_of_match_table[] = {
-	{ .compatible = "samsung,exynos-hdcp", },
+	{ .compatible = "samsung,exynos-hdcp1", },
 	{ },
 };
 
@@ -501,8 +501,6 @@ struct miscdevice hdcp = {
 	.fops	= &hdcp_fops,
 };
 
-module_init(hdcp_init);
-module_exit(hdcp_exit);
 
 MODULE_DESCRIPTION("Exynos Secure hdcp driver");
 MODULE_AUTHOR("<hakmin_1.kim@samsung.com>");
