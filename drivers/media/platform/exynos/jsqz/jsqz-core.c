@@ -1965,7 +1965,7 @@ static const struct dev_pm_ops jsqz_pm_ops = {
 // in the device tree to this driver
 static const struct of_device_id exynos_jsqz_match[] = {
 {
-	.compatible = "samsung,exynos-jsqz",
+	.compatible = "samsung,exynos-jsqz1",
 },
 {},
 };
@@ -1992,7 +1992,6 @@ static struct platform_driver jsqz_driver = {
 	}
 };
 
-builtin_platform_driver(jsqz_driver);
 
 MODULE_AUTHOR("Jungik Seo <jungik.seo@samsung.com>");
 MODULE_DESCRIPTION("Samsung JPEG SQZ Driver");
