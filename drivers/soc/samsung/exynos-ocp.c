@@ -897,7 +897,7 @@ static const struct platform_device_id exynos_ocp_ids[] = {
 
 static struct platform_driver exynos_ocp_driver = {
 	.driver = {
-		.name = "exynos-ocp",
+		.name = "exynos-ocp1",
 		.owner = THIS_MODULE,
 		.of_match_table = of_exynos_ocp_match,
 	},
