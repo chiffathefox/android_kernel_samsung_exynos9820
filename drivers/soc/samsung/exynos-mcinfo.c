@@ -236,7 +236,7 @@ static int exynos_mcinfo_remove(struct platform_device *pdev)
 }
 
 static const struct of_device_id exynos_mcinfo_match[] = {
-	{ .compatible	= "samsung,exynos-mcinfo", },
+	{ .compatible	= "samsung,exynos-mcinfo1", },
 	{ },
 };
 MODULE_DEVICE_TABLE(of, exynos_mcinfo_match);
@@ -254,7 +254,6 @@ static int __init mcinfo_init(void)
 {
 	return platform_driver_probe(&exynos_mcinfo_driver, exynos_mcinfo_probe);
 }
-subsys_initcall(mcinfo_init);
 
 MODULE_AUTHOR("Eunok Jo <eunok25.jo@samsung.com");
 MODULE_DESCRIPTION("Samsung EXYNOS Memory controller specific information");
