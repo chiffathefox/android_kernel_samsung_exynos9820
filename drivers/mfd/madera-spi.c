@@ -142,8 +142,6 @@ static struct spi_driver madera_spi_driver = {
 	.id_table	= madera_spi_ids,
 };
 
-module_spi_driver(madera_spi_driver);
-
 MODULE_DESCRIPTION("Madera SPI bus interface");
 MODULE_AUTHOR("Richard Fitzgerald <rf@opensource.wolfsonmicro.com>");
 MODULE_LICENSE("GPL v2");
