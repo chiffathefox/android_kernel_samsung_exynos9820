@@ -804,7 +804,7 @@ free_data:
 }
 
 static const struct of_device_id of_exynos_hiu_match[] = {
-	{ .compatible = "samsung,exynos-hiu", },
+	{ .compatible = "samsung,exynos-hiu1", },
 	{ },
 };
 
@@ -827,4 +827,3 @@ int __init exynos_hiu_init(void)
 {
 	return platform_driver_register(&exynos_hiu_driver);
 }
-device_initcall(exynos_hiu_init);
