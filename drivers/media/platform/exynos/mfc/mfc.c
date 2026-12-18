@@ -1794,7 +1794,7 @@ static struct mfc_variant mfc_drvdata = {
 
 static const struct of_device_id exynos_mfc_match[] = {
 	{
-		.compatible = "samsung,exynos-mfc",
+		.compatible = "samsung,exynos-mfc1",
 		.data = &mfc_drvdata,
 	},
 	{},
@@ -1831,7 +1831,6 @@ static struct platform_driver mfc_driver = {
 	},
 };
 
-module_platform_driver(mfc_driver);
 
 MODULE_LICENSE("GPL");
 MODULE_AUTHOR("Kamil Debski <k.debski@samsung.com>");
