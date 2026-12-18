@@ -886,7 +886,7 @@ free_data:
 }
 
 static const struct of_device_id of_exynos_ocp_match[] = {
-	{ .compatible = "samsung,exynos-ocp", },
+	{ .compatible = "samsung,exynos-ocp1", },
 	{ },
 };
 
@@ -909,4 +909,3 @@ int __init exynos_ocp_init(void)
 {
 	return platform_driver_register(&exynos_ocp_driver);
 }
-device_initcall(exynos_ocp_init);
