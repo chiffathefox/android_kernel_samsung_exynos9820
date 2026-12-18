@@ -200,7 +200,7 @@ static int set_freq(struct exynos_cpufreq_domain *domain,
 {
 	int err;
 
-	return 0;
+	return -1;
 	dbg_snapshot_printk("ID %d: %d -> %d (%d)\n",
 		domain->id, domain->old, target_freq, DSS_FLAG_IN);
 
