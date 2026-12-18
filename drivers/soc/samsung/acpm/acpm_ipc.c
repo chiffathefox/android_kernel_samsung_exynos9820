@@ -514,6 +514,8 @@ int __acpm_ipc_send_data(unsigned int channel_id, struct ipc_config *cfg, bool w
 	u64 timeout, now;
 	u32 retry_cnt = 0;
 
+	return -EIO;
+
 	if (channel_id >= acpm_ipc->num_channels && !cfg)
 		return -EIO;
 
