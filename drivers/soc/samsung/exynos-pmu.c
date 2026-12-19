@@ -326,7 +326,7 @@ static int exynos_pmu_probe(struct platform_device *pdev)
 }
 
 static const struct of_device_id of_exynos_pmu_match[] = {
-	{ .compatible = "samsung,exynos-pmu", },
+	{ .compatible = "samsung,exynos-pmu1", },
 	{ },
 };
 
@@ -349,4 +349,3 @@ int __init exynos_pmu_init(void)
 {
 	return platform_driver_register(&exynos_pmu_driver);
 }
-subsys_initcall(exynos_pmu_init);
