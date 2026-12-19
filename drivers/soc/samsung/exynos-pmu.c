@@ -55,6 +55,7 @@ int exynos_pmu_write(unsigned int offset, unsigned int val)
 
 int exynos_pmu_update(unsigned int offset, unsigned int mask, unsigned int val)
 {
+	return -1;
 #ifdef CONFIG_SOC_EXYNOS9820
 	int i;
 	unsigned long flags;
